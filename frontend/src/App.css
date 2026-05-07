@@ -1,0 +1,18 @@
+p{
+	text-align: center;
+	font-size: 30px;
+	margin-top: 5vh;
+}
+
+button {
+	padding: 8vh 4vw;
+	text-align: center;
+	font-size: 25px;
+	border: none;
+	box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
+	border-radius: 2vw;
+	background-color: #ff8800;
+	display: flex;
+	margin: auto;
+	margin-top: 20vh;
+}
